@@ -1,40 +1,51 @@
 # Architecture
 
-## Current state
+## Product context
 
-No application source code or technical stack is present in the repository yet. Therefore, no architecture, framework, database, API, or deployment model is declared.
+Elzanager is a learning platform for Veterinary Medicine students at Mansoura University. It needs structured academic content, file and external-link management, practice questions, study progress, and moderated competitions.
 
-## Decisions to make
+## Technical decisions still open
 
 | Area | Decision |
 |---|---|
-| Application type | Pending product definition |
-| Target platforms | Pending |
-| Language and framework | Pending |
-| Application structure | Pending |
-| Data model and storage | Pending |
-| Authentication and authorization | Pending |
-| Network and offline behavior | Pending |
-| Integrations | Pending |
-| Build and release pipeline | Pending |
-| Testing strategy | Pending |
+| Platform: web / Android / iOS / desktop | Pending |
+| Frontend framework | Pending |
+| Backend and API | Pending |
+| Database | Pending |
+| File storage | Pending |
+| Authentication and student eligibility | Pending |
+| Roles and permissions | Pending |
+| Search | Pending |
+| Notifications | Pending |
+| Hosting and deployment | Pending |
+| Backups and recovery | Pending |
+| Testing and observability | Pending |
 
-## Architecture decision records
+## Logical modules
 
-Significant technical choices should be recorded in this document or as separate records under `docs/decisions/`.
+The implementation should keep these concerns separable, regardless of the eventual framework:
 
-Each decision record should contain:
+1. Identity, profiles, and roles.
+2. Academic curriculum and course catalog.
+3. Resource library and file metadata.
+4. Video-link catalog.
+5. Summaries and notes.
+6. Question bank and answer/rubric management.
+7. Practice sessions and exam engine.
+8. Study plans and progress.
+9. Points, rankings, and competitions.
+10. Moderation, reports, and audit history.
 
-- Context and problem.
-- Options considered.
-- Chosen option.
-- Reasons and trade-offs.
-- Date and status.
-- Consequences and migration notes, if applicable.
+## Security and privacy requirements
 
-## Rules
+- Apply role-based access control and least privilege.
+- Validate uploads and scan files before publication.
+- Store secrets outside source control.
+- Protect personal information and minimize collection.
+- Keep audit logs for administrative and content-approval actions.
+- Back up academic content and test restoration.
+- Do not expose answer keys before the intended release point in a practice session.
 
-- Do not add a framework or service before confirming that it fits the product requirements.
-- Keep secrets out of source control.
-- Prefer documented interfaces and testable modules.
-- Record meaningful architecture changes alongside the code that introduces them.
+## Architecture decision process
+
+Do not choose services or frameworks solely because they are popular. Compare options against expected traffic, budget, offline requirements, data sensitivity, maintainability, and the team's skills. Record the chosen option and trade-offs before implementation.

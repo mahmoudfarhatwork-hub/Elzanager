@@ -6,56 +6,64 @@
 
 <p align="center">
   <strong>Elzanager</strong><br>
-  Project workspace and documentation
+  Veterinary Medicine Student Learning Platform — Mansoura University
 </p>
 
 ---
 
-## Project status
-
-**Stage:** Foundation setup  
-**Release:** Not released  
-**Implementation stack:** Not selected / not documented yet
-
 ## About
 
-Elzanager is the project represented by this repository and its existing app icon. Its exact product purpose, target users, platform, and feature set still need to be formally recorded. This README intentionally avoids presenting unconfirmed functionality as implemented.
+Elzanager is a learning and academic community platform designed for students of the Faculty of Veterinary Medicine at Mansoura University.
 
-See [the project brief](docs/PROJECT_BRIEF.md) for the confirmed facts and the decisions that remain open.
+Its goal is to bring the materials students need into one organized place: lecture files, trusted explanation-video links, summaries, question banks, revision tools, academic organization, rankings, and student competitions.
+
+The platform is intended to support learning and revision. It is not an official university system unless formal authorization is obtained, and it does not replace lectures, faculty guidance, or approved course materials.
+
+## Main areas
+
+- **Study library:** course and lecture files, organized by academic year, semester, subject, and lecture.
+- **Video learning:** curated links to explanation videos, with source and language information.
+- **Summaries and notes:** structured summaries and revision sheets linked to their source lectures.
+- **Question bank:** MCQs, essay questions, practical/identification questions where relevant, explanations, and practice tests.
+- **Study organization:** personal study plans, progress tracking, saved resources, and revision lists.
+- **Rankings and competitions:** fair, transparent learning challenges, quizzes, and leaderboards.
+- **Student community:** moderated academic contributions and resource suggestions.
+
+See [Features](docs/FEATURES.md), [Academic Structure](docs/ACADEMIC_STRUCTURE.md), and [Content Model](docs/CONTENT_MODEL.md).
 
 ## Repository map
 
 | Path | Purpose |
 |---|---|
-| `docs/PROJECT_BRIEF.md` | Product definition and confirmed requirements |
-| `docs/PROJECT_STATUS.md` | Current project status |
-| `docs/ROADMAP.md` | Planned project stages |
-| `docs/ARCHITECTURE.md` | Architecture and technology decisions |
-| `docs/BRANDING.md` | Existing icon and visual-identity rules |
-| `docs/AUTO_ACTIVITY.md` | Automatically refreshed record of pushes to `main` |
-| `CHANGELOG.md` | Release history |
-| `CONTRIBUTING.md` | Contribution workflow |
-| `SECURITY.md` | Security issue reporting |
+| `docs/PROJECT_BRIEF.md` | Product purpose, audience, and constraints |
+| `docs/FEATURES.md` | Functional scope and feature requirements |
+| `docs/ACADEMIC_STRUCTURE.md` | Academic hierarchy and course organization |
+| `docs/CONTENT_MODEL.md` | Rules for files, videos, summaries, and questions |
+| `docs/COMMUNITY_AND_COMPETITIONS.md` | Rankings, contests, and moderation principles |
+| `docs/PROJECT_STATUS.md` | Current project state |
+| `docs/ROADMAP.md` | Delivery stages |
+| `docs/ARCHITECTURE.md` | Technical decisions |
+| `docs/BRANDING.md` | Existing icon and identity rules |
+| `docs/AUTO_ACTIVITY.md` | Automated Git activity record |
+| `CHANGELOG.md` | Project change history |
 
-## Project activity
+## Current status
 
-The repository includes a GitHub Actions workflow intended to refresh [the activity record](docs/AUTO_ACTIVITY.md) after pushes to the `main` branch. It records repository activity; it does **not** silently change the product's release version.
+**Stage:** Product definition and repository foundation.  
+**Application implementation:** Not started.  
+**Technology stack:** Not selected.  
+**Release:** No release published.
+
+## Important content and rights rules
+
+- Course materials must be uploaded or shared only when the contributor has permission to do so.
+- Video lessons should be linked to their original platforms and creators; do not re-upload copyrighted videos without authorization.
+- Every resource should show its source, subject, lecture, contributor, and last review date where applicable.
+- Report incorrect, outdated, duplicate, or unauthorized materials for review.
+- Student rankings must reward learning activity fairly and must not expose private academic records.
 
 ## Development
 
-The implementation language, framework, build commands, and test commands have not been selected or documented. They will be added once the technical direction is confirmed.
+The application platform, framework, database, hosting model, and authentication method remain to be selected after the first-release requirements are finalized.
 
-## Documentation
-
-- [Project brief](docs/PROJECT_BRIEF.md)
-- [Roadmap](docs/ROADMAP.md)
-- [Architecture](docs/ARCHITECTURE.md)
-- [Project status](docs/PROJECT_STATUS.md)
-- [Branding](docs/BRANDING.md)
-- [Changelog](CHANGELOG.md)
-- [Contributing](CONTRIBUTING.md)
-- [Security](SECURITY.md)
-
----
-
-<p align="center">Elzanager — project foundation</p>
+See [Contributing](CONTRIBUTING.md) before proposing changes.

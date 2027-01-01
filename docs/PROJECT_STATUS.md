@@ -1,36 +1,47 @@
 # Project Status
 
 **Project:** Elzanager  
-**Repository:** `mahmoudfarhatwork-hub/Elzanager`  
-**Default branch:** `main`  
-**Release:** No release yet  
-**Overall stage:** Repository foundation
+**Audience:** Veterinary Medicine students, Mansoura University  
+**Current stage:** Product definition and repository foundation  
+**Application implementation:** Not started  
+**Release:** None
 
-## Current facts
+## Confirmed product scope
 
-- The repository currently contains the original app icon asset.
-- The initial project README was absent from the current branch.
-- No application source code, technology stack, or feature specification is currently documented.
-- Initial project documentation and repository templates are being added.
+- Academic file library.
+- Explanation-video links.
+- Summaries and revision resources.
+- Question bank and practice.
+- Organization by academic year, semester, subject, and lecture.
+- Study planning and progress.
+- Rankings, quizzes, and competitions.
+- Moderated student contributions.
 
-## Work state
+## Workstreams
 
 | Workstream | Status |
 |---|---|
-| Repository identity | Complete |
-| Existing icon preservation | Complete |
-| Documentation foundation | In progress |
-| Product requirements | Not started |
-| Architecture selection | Not started |
+| Repository foundation | Complete |
+| Existing app icon preserved and referenced | Complete |
+| Product purpose and audience | Defined |
+| Initial feature scope | Documented |
+| Academic curriculum verification | Not started |
+| UX / navigation design | Not started |
+| Platform and technology selection | Not started |
 | Application implementation | Not started |
-| Automated tests | Not started |
-| Release preparation | Not started |
+| Automated application tests | Not started |
+| Pilot and release | Not started |
 
-## Update rule
+## Open decisions
 
-Update this file when a project decision, milestone, implementation state, or release status changes. The automated activity log is maintained separately and must not be used as a substitute for reviewing actual project progress.
+- Supported platforms and MVP target.
+- Student registration and eligibility verification.
+- User roles and permissions.
+- Curriculum version and official content sources.
+- Offline access and download policy.
+- Competition scoring and leaderboard privacy.
+- Hosting, database, storage, and operating budget.
 
-## Current blockers
+## Status update policy
 
-- Product purpose and target users need confirmation.
-- Target platform and technical stack need confirmation.
+Update this document when a decision is approved or a milestone is verified. Do not mark a feature complete based on a mockup or an untested code path.

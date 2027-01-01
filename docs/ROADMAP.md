@@ -1,46 +1,57 @@
 # Roadmap
 
-This roadmap describes the order of work. It is not a claim that application features already exist.
-
 ## Stage 0 — Repository foundation
 
-- [x] Confirm repository identity and default branch.
-- [x] Preserve the existing app icon.
-- [x] Add the initial README and project documentation.
-- [x] Add contribution, security, and issue-reporting templates.
-- [x] Add an automated activity-record workflow.
-- [ ] Confirm that the first workflow run completes successfully.
+- [x] Preserve and reference the existing app icon.
+- [x] Add project documentation and GitHub templates.
+- [x] Add an automated repository activity workflow.
 
 ## Stage 1 — Product definition
 
-- [ ] Confirm the problem and intended users.
-- [ ] Write user stories and primary workflows.
-- [ ] Define functional requirements and acceptance criteria.
-- [ ] Define privacy, security, accessibility, and language requirements.
-- [ ] Agree on the first release scope.
+- [x] Define the product as a study platform for Veterinary Medicine students at Mansoura University.
+- [x] Define core content areas: files, video links, summaries, and questions.
+- [x] Define study organization, progress, rankings, and competitions.
+- [x] Document academic structure and content provenance.
+- [ ] Confirm supported platforms and first-release scope.
+- [ ] Verify curriculum structure and academic content sources.
+- [ ] Define roles, student access, and moderation policy.
 
-## Stage 2 — Technical design
+## Stage 2 — UX and technical design
 
-- [ ] Select target platform(s).
-- [ ] Select language, framework, and toolchain.
-- [ ] Document architecture and data model.
-- [ ] Define testing, packaging, and release strategy.
+- [ ] Map student, contributor, moderator, and administrator journeys.
+- [ ] Create wireframes and navigation structure.
+- [ ] Compare implementation stacks and hosting costs.
+- [ ] Define data model, permissions, file storage, and search.
+- [ ] Define backup, security, and testing strategy.
 
-## Stage 3 — First usable release
+## Stage 3 — MVP
 
-- [ ] Create the application skeleton.
-- [ ] Implement the approved minimum feature set.
-- [ ] Add automated tests and quality checks.
-- [ ] Document setup and usage.
-- [ ] Validate against acceptance criteria.
+Suggested MVP scope, subject to approval:
+- [ ] Student accounts and profiles.
+- [ ] Academic hierarchy: year, semester, subject, lecture.
+- [ ] Searchable library of authorized files and external video links.
+- [ ] Summaries and notes.
+- [ ] MCQ and essay question practice.
+- [ ] Basic quiz results and personal progress.
+- [ ] Admin content-management and review tools.
 
-## Stage 4 — Stabilization and release
+## Stage 4 — Engagement and expansion
 
-- [ ] Resolve release-blocking defects.
-- [ ] Complete privacy and security review.
-- [ ] Prepare release notes and version tag.
-- [ ] Publish the approved release.
+- [ ] Study planner and revision queue.
+- [ ] More question types and mock exams.
+- [ ] Points, badges, and transparent leaderboards.
+- [ ] Scheduled competitions and optional team challenges.
+- [ ] Community submissions and correction workflow.
+- [ ] Notifications and other approved integrations.
 
-## Prioritization
+## Stage 5 — Release and operations
 
-New work should be prioritized by user value, risk, dependencies, and effort. The first release scope must be agreed before implementation tasks are treated as committed.
+- [ ] Complete security, privacy, and content-rights review.
+- [ ] Test with a small student pilot group.
+- [ ] Fix release-blocking defects.
+- [ ] Publish user documentation and release notes.
+- [ ] Establish content maintenance and support ownership.
+
+## Release discipline
+
+A feature is not complete merely because its UI exists. It must meet acceptance criteria, pass relevant tests, handle errors, and have appropriate documentation.
