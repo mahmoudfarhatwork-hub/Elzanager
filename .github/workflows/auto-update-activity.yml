@@ -1,0 +1,70 @@
+name: Update repository activity
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-update-activity-main
+  cancel-in-progress: false
+
+jobs:
+  update-activity:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Refresh activity record
+        shell: bash
+        env:
+          EVENT_PATH: ${{ github.event_path }}
+          COMMIT_SHA: ${{ github.event.after }}
+          ACTOR: ${{ github.actor }}
+          BRANCH: ${{ github.ref_name }}
+          SERVER_URL: ${{ github.server_url }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+
+          COMMIT_MESSAGE="$(jq -r '.head_commit.message // "Push or merge update"' "$EVENT_PATH" | tr '\n' ' ' | sed 's/|/ /g')"
+          EVENT_DATE="$(date -u '+%Y-%m-%d %H:%M:%S UTC')"
+          SHORT_SHA="${COMMIT_SHA:0:7}"
+          COMMIT_URL="${SERVER_URL}/${REPOSITORY}/commit/${COMMIT_SHA}"
+
+          mkdir -p docs
+          if [ ! -f docs/AUTO_ACTIVITY.md ]; then
+            printf '# Automated Repository Activity\n\n' > docs/AUTO_ACTIVITY.md
+          fi
+
+          if ! grep -q '| Date (UTC) | Commit | Actor | Branch | Message |' docs/AUTO_ACTIVITY.md; then
+            cat >> docs/AUTO_ACTIVITY.md <<'EOF'
+
+          | Date (UTC) | Commit | Actor | Branch | Message |
+          |---|---|---|---|---|
+          EOF
+          fi
+
+          printf '| %s | [%s](%s) | %s | %s | %s |\n' \
+            "$EVENT_DATE" "$SHORT_SHA" "$COMMIT_URL" "$ACTOR" "$BRANCH" "$COMMIT_MESSAGE" \
+            >> docs/AUTO_ACTIVITY.md
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/AUTO_ACTIVITY.md
+
+          if git diff --cached --quiet; then
+            echo "Activity record is already up to date."
+            exit 0
+          fi
+
+          git commit -m "chore: refresh automated activity record [skip ci]"
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -1,0 +1,22 @@
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and local workspace
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+
+# Temporary and log files
+*.tmp
+*.temp
+*.log
+
+# Environment secrets
+.env
+.env.*
+!.env.example
